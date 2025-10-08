@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мини-карточка погоды</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-container">
+        <div class="weather-card">
+            <div class="weather-header">
+                <h1>Погода</h1>
+                <button class="theme-toggle" id="themeToggle">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+            
+            <div class="weather-content">
+                <div class="weather-icon" id="weatherIcon">☀️</div>
+                <div class="weather-temp" id="weatherTemp">25°C</div>
+                <div class="weather-desc" id="weatherDesc">Солнечно</div>
+            </div>
+            
+            <div class="weather-actions">
+                <button class="refresh-btn" id="refreshBtn">Обновить</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+    
+</body>
+</html>
